@@ -1,0 +1,1 @@
+paramiko>=3.0  # only needed for audit_mikrotik.py
