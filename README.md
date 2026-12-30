@@ -82,7 +82,7 @@ authorized to test.
 
 ## Author
 
-Dimos Kallionakis — Senior Security & Networks Technician, Gold Coast, Australia.
+dim4646 — Senior Security & Networks Technician, Gold Coast, Australia.
 
 ## License
 
